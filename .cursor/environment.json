@@ -1,4 +1,6 @@
 {
-  "install": "export GH_TOKEN=\"${BROAD_REPO_TOKEN}\"\nexport GITHUB_TOKEN=\"${BROAD_REPO_TOKEN}\"\nif [ -n \"${BROAD_REPO_TOKEN:-}\" ]; then\n  echo \"${BROAD_REPO_TOKEN}\" | gh auth login --hostname github.com --with-token 2>/dev/null || true\n  gh auth setup-git 2>/dev/null || true\nfi\n",
-  "start": "export GH_TOKEN=\"${BROAD_REPO_TOKEN}\"\nexport GITHUB_TOKEN=\"${BROAD_REPO_TOKEN}\"\n"
+  "name": "upvoted",
+  "install": "bash .cursor/install.sh",
+  "start": "bash .cursor/install.sh",
+  "agentCanUpdateSnapshot": true
 }
